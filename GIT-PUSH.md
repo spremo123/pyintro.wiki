@@ -8,6 +8,6 @@ git push - för att ladda upp din commit
 
 git pull - hämta filer från remote dvs github 
 
-git checkout branchnamn - välj en aktiv gren
+git checkout branchnamn - välj en aktiv green
 
 git merge branchnamn - kör merge från branchnamn till den aktuella green
